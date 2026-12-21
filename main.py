@@ -1,3 +1,8 @@
+import streamlit as st
+from google import genai
+
+client = genai.Client(api_key=st.secrets["gemini_api_key"])
+
 import sys
 import os
 from unittest.mock import MagicMock
